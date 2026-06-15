@@ -1,0 +1,32 @@
+<h2>Add Expense</h2>
+
+<input
+  type="text"
+  placeholder="Title"
+  [(ngModel)]="title">
+
+<br><br>
+
+<input
+  type="number"
+  placeholder="Amount"
+  [(ngModel)]="amount">
+
+<br><br>
+
+<input
+  type="text"
+  placeholder="Category"
+  [(ngModel)]="category">
+
+<br><br>
+
+<input
+  type="date"
+  [(ngModel)]="date">
+
+<br><br>
+
+<button (click)="saveExpense()">
+  Save Expense
+</button>

@@ -1,0 +1,29 @@
+<h2>Expenses</h2>
+
+<table border="1">
+  <tr>
+    <th>Title</th>
+    <th>Amount</th>
+    <th>Category</th>
+    <th>Date</th>
+    <th>Action</th>
+  </tr>
+
+  @for(expense of expenseService.getExpenses(); track expense.id){
+
+  <tr>
+    <td>{{expense.title}}</td>
+    <td>{{expense.amount}}</td>
+    <td>{{expense.category}}</td>
+    <td>{{expense.date}}</td>
+
+    <td>
+      <button
+        (click)="deleteExpense(expense.id)">
+        Delete
+      </button>
+    </td>
+  </tr>
+
+  }
+</table>
